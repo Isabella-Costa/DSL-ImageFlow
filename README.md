@@ -27,9 +27,7 @@ A implementação utiliza Python, Lark, OpenCV, NumPy e Matplotlib, com análise
 5. Na seção **20.4 — Interface de utilização**, localize o programa `codigo_usuario`, edite as operações desejadas e execute novamente essa célula e a seguinte:
 
    ```python
-   resultado_usuario = rodar_imageflow(
-       codigo_usuario, modo="otimizado", exportar=True
-   )
+   resultado_usuario = rodar_imageflow(codigo_usuario, modo="otimizado", exportar=True)
    ```
 
    Utilize `modo="convencional"` para executar sem otimização. A última célula de código compara os dois modos. A exportação gera um ZIP com imagens PNG, `experimentos.csv` e `estatisticas.csv`, disponível na pasta `exportacoes_imageflow` do painel de arquivos do Colab.
