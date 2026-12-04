@@ -1,0 +1,10 @@
+imagem "moedas.png"
+
+pipeline tratamento {
+    cinza
+    gaussiano tamanho 5
+    limiar 120
+}
+
+executar tratamento
+mostrar resultado

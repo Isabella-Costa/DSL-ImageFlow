@@ -1,0 +1,8 @@
+imagem "moedas.png"
+
+pipeline tratamento {
+    cinza
+}
+
+executar tratamento
+mostrar resultado

@@ -1,0 +1,16 @@
+imagem "objetos.png"
+
+pipeline suavizacao {
+    gaussiano tamanho testar(3, 5, 7)
+}
+
+pipeline segmentacao {
+    cinza
+    limiar testar(100, 150, 200)
+}
+
+executar suavizacao
+mostrar todos
+
+executar segmentacao
+mostrar todos

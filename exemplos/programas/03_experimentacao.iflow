@@ -1,0 +1,10 @@
+imagem "moedas.png"
+
+pipeline segmentacao {
+    cinza
+    gaussiano tamanho testar(3, 5, 7)
+    limiar testar(100, 150, 200)
+}
+
+executar segmentacao
+mostrar todos

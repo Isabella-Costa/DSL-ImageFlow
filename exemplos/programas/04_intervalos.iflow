@@ -1,0 +1,10 @@
+imagem "documento.png"
+
+pipeline binarizacao {
+    cinza
+    gaussiano tamanho 5
+    limiar intervalo(80, 200, 30)
+}
+
+executar binarizacao
+mostrar todos
