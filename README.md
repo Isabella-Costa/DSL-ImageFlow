@@ -5,7 +5,6 @@ Uma linguagem de domínio específico (DSL) para definição, experimentação e
 **Disciplina:** Compiladores  
 **Professor:** Luís Carlos de Sousa Menezes
 ## Equipe
-
 - Beatraz Maria Bandeira
 - Isabella Vitória G. Costa
 
